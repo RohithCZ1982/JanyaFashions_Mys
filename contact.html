@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Contact | Vibrant Laundry and Dry Cleaning</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Rouge+Script&family=Poppins:wght@300;400;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="top"></div>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <div class="brand-text">
+          <h1>Vibrant Laundry</h1>
+          <p class="tag">and Dry Cleaning</p>
+        </div>
+      </div>
+
+      <nav id="site-nav" class="nav">
+        <a href="index.html#hero">Home</a>
+        <a href="index.html#offers">Offers</a>
+        <a href="index.html#gallery">Gallery</a>
+        <a href="services.html#services">Services</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <circle cx="5" cy="6" r="2" fill="currentColor"/>
+            <circle cx="5" cy="12" r="2" fill="currentColor"/>
+            <circle cx="5" cy="18" r="2" fill="currentColor"/>
+            <path d="M11 6h8M11 12h8M11 18h8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </button>
+        <button id="cart-btn" class="cart-btn" aria-label="Open cart">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4H6z" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M3 6h18" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M16 10a4 4 0 0 1-8 0" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <span id="cart-count" class="cart-count">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="contact" class="contact section container">
+      <h3 class="section-title">Contact</h3>
+      <p>Call or WhatsApp to schedule pickup — or send your selected services using the cart button.</p>
+      <div class="info-grid">
+        <div class="info-card">
+          <h4 class="info-title">Address</h4>
+          <ul class="info-list">
+            <li>Doctor's corner, 968, 9th Cross Rd</li>
+            <li>Gokulam 3rd Stage, Gokulam</li>
+            <li>Mysuru, Karnataka 570002</li>
+          </ul>
+        </div>
+        <div class="info-card">
+          <h4 class="info-title">Contact Numbers</h4>
+          <ul class="info-list">
+            <li><strong>Phone:</strong> +91 73381 15444</li>
+            <li><strong>WhatsApp:</strong> <span id="contact-phone">Replace with business number</span></li>
+          </ul>
+        </div>
+        <div class="info-card">
+          <h4 class="info-title">Business Hours</h4>
+          <ul class="info-list">
+            <li>Sunday 9:30 am–1:30 pm</li>
+            <li>Monday 8:30 am–8 pm</li>
+            <li>Tuesday 8:30 am–8 pm</li>
+            <li>Wednesday 8:30 am–8 pm</li>
+            <li>Thursday 8:30 am–8 pm</li>
+            <li>Friday 8:30 am–8 pm</li>
+            <li>Saturday 8:30 am–8 pm</li>
+          </ul>
+        </div>
+        <div class="info-card">
+          <h4 class="info-title">Service Hours</h4>
+          <ul class="info-list">
+            <li><strong>Delivery:</strong> 9 am–5:30 pm</li>
+            <li><strong>Pick-up:</strong> 9 am–5 pm</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Cart Modal -->
+  <div id="cart-modal" class="cart-modal" aria-hidden="true" role="dialog" aria-labelledby="cart-title">
+    <div class="cart-panel">
+      <header class="cart-header">
+        <h4 id="cart-title">Your Selection</h4>
+        <button id="close-cart" class="close-btn" aria-label="Close cart">&times;</button>
+      </header>
+      <div id="cart-list" class="cart-list">
+        <p class="empty">No services added yet.</p>
+      </div>
+      <footer class="cart-footer">
+        <div class="cart-actions">
+          <button id="clear-cart" class="btn btn-outline">Clear</button>
+          <button id="send-whatsapp" class="btn btn-primary">Send to WhatsApp</button>
+        </div>
+      </footer>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-socials" aria-label="Social links">
+        <a class="social-link whatsapp" href="https://wa.me/7338115444" aria-label="WhatsApp" target="_blank" rel="noopener noreferrer">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M20.5 3.5A11 11 0 0 0 2.6 17.2L2 22l4.9-1.3A11 11 0 1 0 20.5 3.5zm-8.5 17a9 9 0 0 1-4.6-1.2l-.3-.2-2.8.7.7-2.7-.2-.3A9 9 0 1 1 12 20.5zm5.1-6.8c-.3-.2-1.8-.9-2-.9s-.4-.2-.6.2-.7.9-.8 1-.3.2-.6 0a7.4 7.4 0 0 1-2.2-1.3 8.1 8.1 0 0 1-1.5-1.9c-.1-.3 0-.5.1-.6l.4-.4c.1-.1.2-.3.3-.4s.1-.3 0-.5-.6-1.6-.9-2.2c-.2-.5-.5-.4-.6-.4h-.5c-.2 0-.5.1-.7.3s-1 1-1 2.4 1.1 2.8 1.3 3 .2.3 2.5 3 2.9 2.2 3.9 2.6 1 .2 1.4.1 1.8-.7 2.1-1.4.3-1.3.2-1.4-.3-.2-.6-.4z"/>
+          </svg>
+        </a>
+        <a class="social-link instagram" href="https://www.instagram.com/p/DIGbEOoIMhk/" aria-label="Instagram" target="_blank" rel="noopener noreferrer">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3H7zm10.5 2.5a1 1 0 1 1-2 0 1 1 0 0 1 2 0zM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 2.2a2.8 2.8 0 1 0 0 5.6 2.8 2.8 0 0 0 0-5.6z"/>
+          </svg>
+        </a>
+        <a class="social-link facebook" href="https://www.facebook.com/" aria-label="Facebook" target="_blank" rel="noopener noreferrer">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M13 9h3V6h-3c-2.2 0-4 1.8-4 4v2H6v3h3v7h3v-7h3l1-3h-4v-2c0-.6.4-1 1-1z"/>
+          </svg>
+        </a>
+      </div>
+      <div>
+        <strong>Vibrant Laundry</strong>
+        <div class="muted">Premium laundry & dry cleaning</div>
+      </div>
+      <div class="muted">© <span id="year"></span> Vibrant Laundry</div>
+    </div>
+  </footer>
+
+  <a href="#top" class="floating-washer" aria-label="Back to top">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+      <rect x="4" y="2.5" width="16" height="19" rx="2.5" stroke="currentColor" stroke-width="1.6"/>
+      <circle cx="12" cy="13.5" r="4.8" stroke="currentColor" stroke-width="1.6"/>
+      <path d="M9 12.5c1.2-1.6 2.6-2.6 4-3.2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+      <circle cx="8" cy="7" r="1" fill="currentColor"/>
+      <circle cx="11" cy="7" r="1" fill="currentColor"/>
+    </svg>
+  </a>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
